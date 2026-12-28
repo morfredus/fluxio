@@ -2,7 +2,7 @@
 
 *(Version anglaise : [GUIDE.md](GUIDE.md).)*
 
-Fluxio lit vos PDF (tickets Z, factures, relevés bancaires, états FDJ…), vous montre ce qu'il a compris à côté du document, puis rapproche tout cela de votre banque. **Version alpha** : c'est une aide à la gestion, pas votre comptabilité. Vérifiez les chiffres et gardez vos PDF et vos sauvegardes.
+Fluxio lit vos PDF (tickets Z, factures, relevés bancaires, états FDJ…), vous montre ce qu'il a compris à côté du document, puis rapproche tout cela de votre banque. **Version bêta** : c'est une aide à la gestion, pas votre comptabilité. Vérifiez les chiffres et gardez vos PDF et vos sauvegardes.
 
 Les menus sont écrits en gras, par exemple **Réglages → Licence…**.
 
@@ -66,14 +66,25 @@ Dans chaque écran, des cases à cocher filtrent par statut et indiquent le nomb
 
 **Statut comptable** (clic droit) : *À envoyer*, *Envoyé au comptable*, *Comptabilisé*.
 
-**Sauvegardes** : **Fichier → Sauvegarde et restauration…**.
-- Une copie automatique est faite à la fermeture, au plus une par jour, si la base contient des documents. Les 10 dernières sont gardées dans `%APPDATA%\Fluxio\sauvegardes\`. Désactivable dans les réglages.
+**Sauvegardes** : **Fichier → Sauvegarde et restauration…** (sauvegarder, restaurer, importer) et **Réglages → Sauvegarde, copie externe et chiffrement…** (tous les réglages).
+- Une copie automatique est faite au démarrage et à la fermeture, si la base contient des documents : une par jour, la plus récente. Les 10 dernières et une par mois sur 12 mois sont gardées dans `%APPDATA%\Fluxio\sauvegardes\` (nombres réglables).
 - Vous pouvez aussi faire une sauvegarde complète ou celle d'un seul exercice.
 - Avant toute restauration, Fluxio sauvegarde d'abord l'état actuel.
 
-**Réglages** (**Réglages → Société, exercice, langue et exports CSV…**) : société, SIRET, nom bancaire, début d'exercice, langue (au prochain lancement), régime et jour de TVA, jours de fermeture hebdomadaire (non signalés comme « sans Z »), sauvegarde automatique, séparateur CSV.
+**Copie hors de l'ordinateur (conseillée).** Les copies ci-dessus sont sur le même disque que la base : une panne, un vol ou un rançongiciel emporte tout.
+- **Conseillé : une clé USB ou un NAS, avec chiffrement.** Chaque copie est relue et comparée à l'original. Une clé laissée branchée est exposée comme le disque : débranchez-la, ou utilisez deux clés en alternance.
+- **Chiffrement** (AES-256) : choisissez un mot de passe, **notez-le et rangez-le ailleurs**. Perdu, il rend les copies définitivement illisibles. Une copie chiffrée se relit avec Fluxio.
+- Un bandeau jaune signale une copie qui échoue ou qui date de plus de 7 jours.
 
-**Où sont mes données ?** Dans `%APPDATA%\Fluxio\fluxio.db`, hors du dossier du programme : une mise à jour ou une désinstallation n'y touche pas. **Réglages → Ouvrir le dossier des données** l'ouvre. Rien n'est envoyé sur Internet.
+**Service cloud (seulement sur votre demande).** Google Drive, OneDrive, pCloud… : installez le logiciel du fournisseur et choisissez un dossier qu'il synchronise. Fluxio demande votre accord explicite avant d'y écrire.
+- **Vos données quittent alors votre maîtrise** : l'hébergeur peut être soumis à des lois étrangères donnant accès à vos données (par exemple le CLOUD Act américain), bloquer votre compte ou changer ses conditions.
+- **Chiffrez la sauvegarde**, et gardez aussi une copie chez vous.
+
+Les PDF d'origine ne sont pas dans les sauvegardes : conservez-les à part.
+
+**Réglages** (**Réglages → Société, exercice, langue et exports CSV…**) : société, SIRET, nom bancaire, début d'exercice, langue (au prochain lancement), régime et jour de TVA, jours de fermeture hebdomadaire (non signalés comme « sans Z »), séparateur CSV.
+
+**Où sont mes données ?** Dans `%APPDATA%\Fluxio\fluxio.db`, hors du dossier du programme : une mise à jour ou une désinstallation n'y touche pas. **Réglages → Ouvrir le dossier des données** l'ouvre. Fluxio n'envoie rien sur Internet ; seul le logiciel de votre fournisseur cloud le fait, si vous avez choisi et accepté cette copie.
 
 ## 7. Licence
 

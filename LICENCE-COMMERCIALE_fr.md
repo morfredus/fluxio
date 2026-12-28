@@ -28,7 +28,7 @@ Le code source n'est pas fourni avec la licence commerciale. Il peut être commu
 
 ## 6. Garantie et responsabilité
 
-Fluxio est fourni **en l'état**, en **version alpha**, sans garantie d'aucune sorte, notamment d'exactitude de la lecture des documents ou des calculs. C'est un **outil d'aide à la gestion** : le Titulaire reste seul responsable de sa comptabilité, de ses déclarations fiscales et sociales, de la vérification des chiffres affichés et de la **sauvegarde de ses données**.
+Fluxio est fourni **en l'état**, en **version bêta**, sans garantie d'aucune sorte, notamment d'exactitude de la lecture des documents ou des calculs. C'est un **outil d'aide à la gestion** : le Titulaire reste seul responsable de sa comptabilité, de ses déclarations fiscales et sociales, de la vérification des chiffres affichés et de la **sauvegarde de ses données**.
 
 Dans la limite permise par la loi, la responsabilité du Concédant est exclue pour tout dommage indirect (perte d'exploitation, de chiffre d'affaires, de données, pénalités ou redressements) et, pour les autres dommages, limitée aux sommes effectivement payées pour la licence (la licence étant gratuite, ce montant est nul). Rien dans ces conditions n'exclut une responsabilité qui ne peut l'être en droit.
 

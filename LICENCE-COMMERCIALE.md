@@ -30,7 +30,7 @@ The source code is not supplied with the commercial license. It can be shared on
 
 ## 6. Warranty and liability
 
-Fluxio is provided **as is**, as an **alpha version**, without warranty of any kind, including the accuracy of document reading or calculations. It is a **management aid**: the Licensee alone remains responsible for its accounting, its tax and social filings, the checking of the figures displayed and the **backup of its data**.
+Fluxio is provided **as is**, as a **beta version**, without warranty of any kind, including the accuracy of document reading or calculations. It is a **management aid**: the Licensee alone remains responsible for its accounting, its tax and social filings, the checking of the figures displayed and the **backup of its data**.
 
 To the extent permitted by law, the Licensor is not liable for any indirect damage (loss of business, revenue or data, penalties or tax adjustments) and, for other damage, liability is limited to the amount actually paid for the license, the license being free of charge, that amount is zero. Nothing in these conditions excludes a liability that cannot be excluded by law.
 

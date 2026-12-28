@@ -2,7 +2,7 @@
 
 *(French version: [GUIDE_fr.md](GUIDE_fr.md).)*
 
-Fluxio reads your PDFs (Z reports, invoices, bank statements, lottery statements…), shows what it understood next to the document, then reconciles it all with your bank. **Alpha version**: it is a management aid, not your bookkeeping. Check the figures and keep your PDFs and backups.
+Fluxio reads your PDFs (Z reports, invoices, bank statements, lottery statements…), shows what it understood next to the document, then reconciles it all with your bank. **Beta version**: it is a management aid, not your bookkeeping. Check the figures and keep your PDFs and backups.
 
 Menus are written in bold, for example **Settings → License…**.
 
@@ -66,14 +66,25 @@ Each screen has check boxes that filter by status and show the number of lines. 
 
 **Accounting status** (right-click): *To send*, *Sent to the accountant*, *Booked*.
 
-**Backups**: **File → Backup and restore…**.
-- An automatic copy is made when you quit, at most once a day, if the database holds documents. The last 10 are kept in `%APPDATA%\Fluxio\sauvegardes\`. It can be turned off in the settings.
+**Backups**: **File → Backup and restore…** (back up, restore, import) and **Settings → Backup, external copy and encryption…** (all the settings).
+- An automatic copy is made at start and when you quit, if the database holds documents: one per day, the latest. The last 10, plus one per month for 12 months, are kept in `%APPDATA%\Fluxio\sauvegardes\` (numbers can be changed).
 - You can also make a full backup or one for a single financial year.
 - Before any restore, Fluxio first backs up the current state.
 
-**Settings** (**Settings → Company, financial year, language and CSV exports…**): company, SIRET, bank name, start of financial year, language (next start), VAT regime and day, weekly closing days (not flagged as "no Z"), automatic backup, CSV separator.
+**Copy outside the computer (recommended).** The copies above are on the same disk as the database: a failure, theft or ransomware takes everything.
+- **Recommended: a USB drive or a NAS, with encryption.** Each copy is read back and compared with the original. A drive left plugged in is as exposed as the disk: unplug it, or alternate two drives.
+- **Encryption** (AES-256): choose a password, **write it down and keep it elsewhere**. If lost, the copies can never be read. An encrypted copy is read back with Fluxio.
+- A yellow banner reports a copy that fails or is more than 7 days old.
 
-**Where is my data?** In `%APPDATA%\Fluxio\fluxio.db`, outside the program folder: an update or an uninstall does not touch it. **Settings → Open the data folder** opens it. Nothing is sent over the Internet.
+**Cloud service (only if you ask for it).** Google Drive, OneDrive, pCloud…: install the provider's software and choose a folder it synchronises. Fluxio asks for your explicit consent before writing there.
+- **Your data then leaves your control**: the host may be subject to foreign laws giving access to your data (for example the US CLOUD Act), block your account or change its terms.
+- **Encrypt the backup**, and also keep a copy at home.
+
+The original PDFs are not in the backups: keep them separately.
+
+**Settings** (**Settings → Company, financial year, language and CSV exports…**): company, SIRET, bank name, start of financial year, language (next start), VAT regime and day, weekly closing days (not flagged as "no Z"), CSV separator.
+
+**Where is my data?** In `%APPDATA%\Fluxio\fluxio.db`, outside the program folder: an update or an uninstall does not touch it. **Settings → Open the data folder** opens it. Fluxio sends nothing over the Internet; only your cloud provider's software does, if you chose and accepted that copy.
 
 ## 7. License
 

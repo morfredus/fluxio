@@ -2,6 +2,25 @@
 
 ## [Unreleased]
 
+## [0.1.0-beta.1] - 2026-12-28
+
+**Bêta** : première version bêta. Vérifiez toujours les chiffres et gardez vos PDF et vos sauvegardes.
+
+- Sauvegarde automatique au démarrage en plus de la fermeture ; la copie du jour est la plus récente (auparavant la première : les saisies faites ensuite n'étaient pas copiées). Conservation : 10 dernières et une par mois sur 12 mois.
+- Copie hors de l'ordinateur vers une clé USB ou un NAS (conseillée), ou vers un dossier cloud synchronisé, sur accord explicite et avec avertissement sur la souveraineté des données. Chiffrement AES-256 conseillé (nouvelle dépendance : `cryptography`). Chaque copie est relue et vérifiée.
+- Bandeau d'alerte si une sauvegarde échoue ou si la copie externe date de plus de 7 jours.
+- Menu Réglages → « Sauvegarde, copie externe et chiffrement… ».
+- Marges minimales dans la fenêtre principale : textes et boutons ne touchent plus les bords.
+- La base bac à sable a son propre dossier de sauvegardes (`sauvegardes_fluxio_sandbox`).
+- Documentation only: the French README no longer names the sandbox folder path (the workspace folder was renamed). The production folder is now `40-fluxio`.
+
+## [0.1.0-alpha.27] - 2026-11-29
+
+**Alpha** : toujours pas éprouvée en conditions réelles ; vérifiez les chiffres.
+
+- Gel au redimensionnement de la zone du PDF (fenêtre maximisée, 115 documents dans la liste) : non reproduit chez nous (essais avec 114 PDF, fenêtre maximisée, rendu réel, pire pas de 40 ms), donc deux mesures de précaution. Le séparateur entre la liste, le formulaire et le PDF ne recalcule plus rien pendant le glissement : seul un trait suit la souris, et l'affichage est mis à jour une seule fois au relâchement. Et un journal de diagnostic `gel.log` (dossier des données) : si la fenêtre ne répond plus pendant 30 secondes, le programme y écrit l'endroit où il est bloqué.
+- Si le gel se reproduit, envoyer le contenu de `gel.log` (il ne contient ni nom de société ni montant, seulement des noms de fonctions) avec la manœuvre faite : séparateur glissé, bord de fenêtre ou bouton Largeur / Page entière.
+
 ## [0.1.0-alpha.26] - 2026-11-27
 
 **Alpha** : toujours pas éprouvée en conditions réelles ; vérifiez les chiffres.

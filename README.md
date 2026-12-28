@@ -1,12 +1,12 @@
 # Fluxio
 
-**Status: alpha** · Windows 64-bit · French and English
+**Status: beta** · Windows 64-bit · French and English
 
 Fluxio is a standalone Windows application for small shops such as a bar, tobacconist, lottery and betting counter or hotel. Drop in the PDFs you already have: cash-register Z reports, supplier invoices, bank statements and lottery (FDJ) statements. Fluxio reads them, shows what it understood next to the original PDF, and lets you correct anything before you validate.
 
 Once documents are validated it reconciles them: invoices against bank debits, daily card takings against the card batches credited by the bank, cash deposits against bank deposits, and the weekly lottery settlement against the Wednesday debit. It also builds statistics: sales by family and month (with year-on-year comparison), lottery results by game, supplier spending, bank movements, VAT and profitability. It tracks commitments (loans with deferral and insurance, equipment rentals, rents), projects your cash week by week and prepares the export for your accountant.
 
-Everything stays on your computer in a local SQLite database: no account, no cloud.
+Everything stays on your computer in a local SQLite database: no account, no cloud required.
 
 ## Download
 
@@ -16,7 +16,7 @@ Get the latest release from the [Releases](../../releases) page: either **`Fluxi
 - CSV exports ask which column separator to use: comma (standard) or semicolon (French-language Excel); the choice can also be fixed in the settings.
 - The left-hand list can be filtered: a "Not yet validated only" check box and a button to hide or show the "Information" documents.
 - The program is **not code-signed**: Windows SmartScreen may warn on the first run.
-- Your data lives in `%APPDATA%\Fluxio\fluxio.db`, outside the program folder: updating never touches it. To back up, copy that file.
+- Your data lives in `%APPDATA%\Fluxio\fluxio.db`, outside the program folder: updating never touches it. Automatic backup, with a recommended encrypted copy on a USB drive or NAS (see the guide).
 - The language (French / English) is chosen in the settings and applied at the next start.
 
 ## User guide
