@@ -69,7 +69,7 @@ Each screen has check boxes that filter by status and show the number of lines. 
 **Backups**: **File → Backup and restore…** (back up, restore, import) and **Settings → Backup, external copy and encryption…** (all the settings).
 - An automatic copy is made at start and when you quit, if the database holds documents: one per day, the latest. The last 10, plus one per month for 12 months, are kept in `%APPDATA%\Fluxio\sauvegardes\` (numbers can be changed).
 - You can also make a full backup or one for a single financial year.
-- Before any restore, Fluxio first backs up the current state.
+- **Restore**: **File → Restore from a backup…** (also under **Settings**). The window opens on your drive or NAS if it is connected. Before any restore, Fluxio first backs up the current state.
 
 **Copy outside the computer (recommended).** The copies above are on the same disk as the database: a failure, theft or ransomware takes everything.
 - **Recommended: a USB drive or a NAS, with encryption.** Each copy is read back and compared with the original. A drive left plugged in is as exposed as the disk: unplug it, or alternate two drives.
@@ -80,7 +80,7 @@ Each screen has check boxes that filter by status and show the number of lines. 
 - **Your data then leaves your control**: the host may be subject to foreign laws giving access to your data (for example the US CLOUD Act), block your account or change its terms.
 - **Encrypt the backup**, and also keep a copy at home.
 
-The original PDFs are not in the backups: keep them separately.
+**Your PDFs are backed up too**, once each, in a folder next to the copies (`pdf` on this PC, `fluxio_pdf` on the drive or NAS, encrypted if you encrypt); a backup made by hand contains them. On restore, a missing PDF is put back in `%APPDATA%\Fluxio\pdf_restaures`. Move the `fluxio_pdf` folder along with the `.zip` files. Only validated documents are concerned.
 
 **Settings** (**Settings → Company, financial year, language and CSV exports…**): company, SIRET, bank name, start of financial year, language (next start), VAT regime and day, weekly closing days (not flagged as "no Z"), CSV separator.
 

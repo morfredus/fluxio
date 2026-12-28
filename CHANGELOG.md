@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.1.0-beta.2] - 2026-12-28
+
+**Bêta** : vérifiez toujours les chiffres et gardez vos PDF et vos sauvegardes.
+
+- Les PDF d'origine sont sauvegardés (une fois chacun, chiffrés sur la copie externe si le chiffrement est actif) et remis en place à la restauration.
+- Entrée de menu « Restaurer depuis une sauvegarde… » (Fichier et Réglages), ouverte sur le dossier de la copie externe s'il est accessible.
+
 ## [0.1.0-beta.1] - 2026-12-28
 
 **Bêta** : première version bêta. Vérifiez toujours les chiffres et gardez vos PDF et vos sauvegardes.

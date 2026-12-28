@@ -69,7 +69,7 @@ Dans chaque écran, des cases à cocher filtrent par statut et indiquent le nomb
 **Sauvegardes** : **Fichier → Sauvegarde et restauration…** (sauvegarder, restaurer, importer) et **Réglages → Sauvegarde, copie externe et chiffrement…** (tous les réglages).
 - Une copie automatique est faite au démarrage et à la fermeture, si la base contient des documents : une par jour, la plus récente. Les 10 dernières et une par mois sur 12 mois sont gardées dans `%APPDATA%\Fluxio\sauvegardes\` (nombres réglables).
 - Vous pouvez aussi faire une sauvegarde complète ou celle d'un seul exercice.
-- Avant toute restauration, Fluxio sauvegarde d'abord l'état actuel.
+- **Restaurer** : **Fichier → Restaurer depuis une sauvegarde…** (aussi dans **Réglages**). La fenêtre s'ouvre sur votre clé ou NAS s'il est branché. Avant toute restauration, Fluxio sauvegarde d'abord l'état actuel.
 
 **Copie hors de l'ordinateur (conseillée).** Les copies ci-dessus sont sur le même disque que la base : une panne, un vol ou un rançongiciel emporte tout.
 - **Conseillé : une clé USB ou un NAS, avec chiffrement.** Chaque copie est relue et comparée à l'original. Une clé laissée branchée est exposée comme le disque : débranchez-la, ou utilisez deux clés en alternance.
@@ -80,7 +80,7 @@ Dans chaque écran, des cases à cocher filtrent par statut et indiquent le nomb
 - **Vos données quittent alors votre maîtrise** : l'hébergeur peut être soumis à des lois étrangères donnant accès à vos données (par exemple le CLOUD Act américain), bloquer votre compte ou changer ses conditions.
 - **Chiffrez la sauvegarde**, et gardez aussi une copie chez vous.
 
-Les PDF d'origine ne sont pas dans les sauvegardes : conservez-les à part.
+**Vos PDF sont sauvegardés aussi**, chacun une fois, dans un dossier à côté des copies (`pdf` sur ce PC, `fluxio_pdf` sur la clé ou le NAS, chiffrés si vous chiffrez) ; une sauvegarde faite à la main les contient. À la restauration, un PDF absent est remis dans `%APPDATA%\Fluxio\pdf_restaures`. Copiez le dossier `fluxio_pdf` avec les fichiers `.zip` si vous les déplacez. Seuls les documents validés sont concernés.
 
 **Réglages** (**Réglages → Société, exercice, langue et exports CSV…**) : société, SIRET, nom bancaire, début d'exercice, langue (au prochain lancement), régime et jour de TVA, jours de fermeture hebdomadaire (non signalés comme « sans Z »), séparateur CSV.
 
